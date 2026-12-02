@@ -15,6 +15,7 @@ Memeplex is a design and is not implemented. These schemas are not published yet
 | `reply` | [reply.json](reply.json) | A reply, or a review when it has a `verdict` |
 | `rating` | [rating.json](rating.json) | A score on a scale the rating states |
 | `tag` | [tag.json](tag.json) | A label, a reaction, or a custom emoji when it has an `image` |
+| `feed` | [feed.json](feed.json) | A feed: a title and a reference to a JSON document that holds its lists, which the schema does not describe |
 
 ## Grants
 
