@@ -17,6 +17,8 @@ Memeplex is a design and is not implemented. These schemas are not published yet
 | `tag` | [tag.json](tag.json) | A label, a reaction, or a custom emoji when it has an `image` |
 | `feed` | [feed.json](feed.json) | A feed: a title and a reference to a JSON document that holds its lists, which the schema does not describe |
 
+An object names in `grant` the grant a client published it under. An object that its author publishes under their own key has no `grant`.
+
 ## Grants
 
 | Schema | What it is |
