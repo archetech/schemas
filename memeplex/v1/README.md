@@ -16,6 +16,7 @@ These schemas are not published yet. When they are, each DID and `versionId` is 
 | `rating` | [rating.json](rating.json) | A score on a scale the rating states |
 | `tag` | [tag.json](tag.json) | A label, a reaction, or a custom emoji when it has an `image` |
 | `feed` | [feed.json](feed.json) | A feed: a title and a reference to a JSON document that holds its lists, which the schema does not describe |
+| `collection` | [collection.json](collection.json) | A collection, such as a book, a periodical or a reading list: a title and a reference to a JSON document that holds its entries, which the schema does not describe |
 
 An object names in `grant` the grant a client published it under. An object that its author publishes under their own key has no `grant`.
 
