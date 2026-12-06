@@ -21,6 +21,8 @@ An object names in `grant` the grant a client published it under. An object that
 
 An object that names `continues` and `continuesVersion` continues another object of the same author, kind and target, so that a publication can be changed without the client that holds it. The reference states when a continuation counts.
 
+A `post` or a `paper` may list in `relations` how it relates to a version of another publication: `translation-of`, `corrects`, `retracts`, `uses` or `part-of`. A relation is a claim by whoever states it and attributes nothing.
+
 ## Grants
 
 | Schema | What it is |
