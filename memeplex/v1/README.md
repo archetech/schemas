@@ -24,6 +24,8 @@ An object that names `continues` and `continuesVersion` continues another object
 
 A `post` or a `paper` may list in `relations` how it relates to a version of another publication: `translation-of`, `corrects`, `retracts`, `uses` or `part-of`. A relation is a claim by whoever states it and attributes nothing.
 
+A response (a reply, rating, tag, or a post with a `target`) may name in `passage` the part of its target it is about: `start` and `end` are byte offsets into the UTF-8 source text of the target version, and `exact` is the text between them. A reader that finds the bytes do not equal `exact` treats the response as one on the whole version. The reference states the rule; `start < end` is a check beyond the schema.
+
 ## Grants
 
 | Schema | What it is |
