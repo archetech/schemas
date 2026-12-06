@@ -4,7 +4,7 @@ Schemas for [Memeplex](https://github.com/archetech/archon/blob/main/docs/plans/
 
 The [Memeplex reference](https://github.com/archetech/archon/blob/main/docs/plans/memeplex-reference-1436.md) is normative. It holds the text of each schema and three checks a schema cannot express: a rating's bounds, a paper's `authors` including its `author`, and an expiry being a real instant. The files here are that text, each with `$schema` and the definitions it refers to, so that each stands alone.
 
-Memeplex is a design and is not implemented. These schemas are not published yet. When they are, each DID and `versionId` is recorded below, and the schemas for `v: 1` do not change after that: a change to what is valid is a new `v`.
+These schemas are not published yet. When they are, each DID and `versionId` is recorded below, and the schemas for `v: 1` do not change after that: a change to what is valid is a new `v`.
 
 ## Objects
 
@@ -18,6 +18,8 @@ Memeplex is a design and is not implemented. These schemas are not published yet
 | `feed` | [feed.json](feed.json) | A feed: a title and a reference to a JSON document that holds its lists, which the schema does not describe |
 
 An object names in `grant` the grant a client published it under. An object that its author publishes under their own key has no `grant`.
+
+An object that names `continues` and `continuesVersion` continues another object of the same author, kind and target, so that a publication can be changed without the client that holds it. The reference states when a continuation counts.
 
 ## Grants
 
