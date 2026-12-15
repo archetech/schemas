@@ -4,7 +4,7 @@ Schemas for [Memeplex](https://github.com/archetech/archon/blob/main/docs/plans/
 
 The [Memeplex reference](https://github.com/archetech/archon/blob/main/docs/plans/memeplex-reference-1436.md) is normative. It holds the text of each schema and three checks a schema cannot express: a rating's bounds, a paper's `authors` including its `author`, and an expiry being a real instant. The files here are that text, each with `$schema` and the definitions it refers to, so that each stands alone.
 
-These schemas are not published yet. When they are, each DID and `versionId` is recorded below, and the schemas for `v: 1` do not change after that: a change to what is valid is a new `v`.
+These schemas are published as schema assets on BTC:mainnet under the Archetech DID `did:cid:bagaaieraquda3n2yt5xvn3kez7bahkkcgbkueh3idejyoijn6xkslevosyqa` (`archetech@4tress.org`); each DID and `versionId` is recorded below. The schemas for `v: 1` do not change: a change to what is valid is a new `v`.
 
 ## Objects
 
@@ -37,7 +37,17 @@ A response (a reply, rating, tag, or a post with a `target`) may name in `passag
 
 ## Published as
 
-Not yet published.
+| File | DID | versionId |
+|---|---|---|
+| `collection.json` | `did:cid:bagaaiera5btkrfdtdaoxie3wowwxr7t2lg6wafhxrmhjsn7rxussjqsrmfsa` | `bagaaiera5btkrfdtdaoxie3wowwxr7t2lg6wafhxrmhjsn7rxussjqsrmfsa` |
+| `feed.json` | `did:cid:bagaaierak56pgwq2yorao3n4i3ytkexfj57z7ekl3ih32nkparndunnyaova` | `bagaaierak56pgwq2yorao3n4i3ytkexfj57z7ekl3ih32nkparndunnyaova` |
+| `grant.json` | `did:cid:bagaaierajgeq23bwugi6ai7b6s3ecyxo6twjeymowhmqpsiorc6k6y4f5vva` | `bagaaierajgeq23bwugi6ai7b6s3ecyxo6twjeymowhmqpsiorc6k6y4f5vva` |
+| `grant-request.json` | `did:cid:bagaaiera574uumxasv3bhu6wgray7os4ugymkqexiqfbnbw4epksvyexkona` | `bagaaiera574uumxasv3bhu6wgray7os4ugymkqexiqfbnbw4epksvyexkona` |
+| `paper.json` | `did:cid:bagaaieram26eudg2pzpp4exvnkx67nnsg2nmmqd4ofqxhgupc7g6wotuvvkq` | `bagaaieram26eudg2pzpp4exvnkx67nnsg2nmmqd4ofqxhgupc7g6wotuvvkq` |
+| `post.json` | `did:cid:bagaaiera2xu5qi34eud6a65vf3ctfofo3d45nyriheboilykbvisqzuwqgfq` | `bagaaiera2xu5qi34eud6a65vf3ctfofo3d45nyriheboilykbvisqzuwqgfq` |
+| `rating.json` | `did:cid:bagaaierakup3dghzxa6fnhfjtkg5jhsc4sijhw4qstx2rj67jo5hj23dhmva` | `bagaaierakup3dghzxa6fnhfjtkg5jhsc4sijhw4qstx2rj67jo5hj23dhmva` |
+| `reply.json` | `did:cid:bagaaierabdvlljtgnonlpfl4mbddidnu6l4o7vfrbxtectgiryc5woaianxq` | `bagaaierabdvlljtgnonlpfl4mbddidnu6l4o7vfrbxtectgiryc5woaianxq` |
+| `tag.json` | `did:cid:bagaaierabzqcmln7wqzmtq3kueo2ndnk3aqrotfdqaaqehtxzcdz3o2xiy7a` | `bagaaierabzqcmln7wqzmtq3kueo2ndnk3aqrotfdqaaqehtxzcdz3o2xiy7a` |
 
 ## Testing
 
